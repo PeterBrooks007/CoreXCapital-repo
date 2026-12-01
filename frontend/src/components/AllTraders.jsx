@@ -303,7 +303,7 @@ const AllTraders = () => {
                           color="#10b981"
                           lineHeight={1.2}
                         >
-                         +{experttrader?.profitShare ?? "0%"}
+                          +{experttrader?.profitShare ?? "0%"}
                         </Typography>
 
                         {/* Decorative performance chart */}
@@ -365,7 +365,7 @@ const AllTraders = () => {
                             color="#8490a5"
                           >
                             {/* {experttrader?.copiers ?? "0"} */}
-                             {1393 + index * 127}
+                            {1393 + index * 127}
                           </Typography>
                           <Typography fontSize={11} color="#8490a5">
                             Copiers
@@ -418,9 +418,13 @@ const AllTraders = () => {
                         variant="contained"
                         fullWidth
                         disabled={loading}
+                        // onClick={() => {
+                        //   setSelectedTrader(experttrader);
+                        //   handleOpen();
+                        // }}
                         onClick={() => {
-                          setSelectedTrader(experttrader);
-                          handleOpen();
+                          handleCopyTrader(experttrader?._id);
+                          handleClose();
                         }}
                         sx={{
                           textTransform: "none",
